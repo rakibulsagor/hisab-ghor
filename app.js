@@ -83,4 +83,20 @@
 
   applyLang();
   applyTheme();
+
+  // GitHub star count (optional; hidden if unavailable)
+  var starEl = document.getElementById('ghStars');
+  if (starEl && window.fetch) {
+    fetch('https://api.github.com/repos/rakibulsagor/hisab-ghor')
+      .then(function (r) {
+        return r.ok ? r.json() : null;
+      })
+      .then(function (repo) {
+        if (repo && typeof repo.stargazers_count === 'number' && repo.stargazers_count > 0) {
+          starEl.textContent = repo.stargazers_count;
+          starEl.hidden = false;
+        }
+      })
+      .catch(function () {});
+  }
 })();
