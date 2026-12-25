@@ -3,13 +3,319 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <link rel="icon" type="image/svg+xml" href="./hisab-ghor-logo.svg" />
-    <link rel="apple-touch-icon" href="./icon-192.png" />
-    <meta name="theme-color" content="#08352A" />
-    <title>হিসাব ঘর</title>
+    <title>হিসাব ঘর — গ্যাস ও পানির দোকানের হিসাব</title>
+    <meta
+      name="description"
+      content="গ্যাস সিলিন্ডার আর পানির জারের দোকানের জন্য বানানো সহজ হিসাবের অ্যাপ। বিক্রি, মাল আসলো, ক্রেতার বাকি, সাপ্লায়ার খাতা, লাভ আর Google Drive ব্যাকআপ—সব এক অ্যাপে, অফলাইনে।"
+    />
+    <meta name="theme-color" content="#000000" />
+    <link rel="icon" type="image/svg+xml" href="./assets/logo.svg" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+    <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <!-- Global nav -->
+    <header class="globalnav">
+      <div class="globalnav-inner">
+        <a class="gn-brand" href="#top" aria-label="হিসাব ঘর">
+          <img src="./assets/logo.svg" alt="" width="22" height="22" />
+          <span>হিসাব ঘর</span>
+        </a>
+        <nav class="gn-links" aria-label="প্রধান মেনু">
+          <a href="#overview">পরিচিতি</a>
+          <a href="#features">ফিচার</a>
+          <a href="#screens">স্ক্রিনশট</a>
+          <a href="#backup">ব্যাকআপ</a>
+          <a href="#download">ডাউনলোড</a>
+        </nav>
+        <a class="gn-cta" href="#download">নামান</a>
+      </div>
+    </header>
+
+    <!-- Product sub nav -->
+    <div class="subnav">
+      <div class="subnav-inner">
+        <a class="subnav-name" href="#top">হিসাব ঘর</a>
+        <div class="subnav-links">
+          <a href="#overview">পরিচিতি</a>
+          <a href="#features">ফিচার</a>
+          <a href="#screens">স্ক্রিনশট</a>
+          <a href="#backup">ব্যাকআপ</a>
+        </div>
+        <a class="btn primary small" href="#download">অ্যাপ নামান</a>
+      </div>
+    </div>
+
+    <main id="top">
+      <!-- Hero tile: light -->
+      <section class="tile tile-light hero" id="overview">
+        <p class="eyebrow">হিসাব ঘর · সংস্করণ ১.০.৩</p>
+        <h1 class="hero-display">দোকানের হিসাব,<br />এখন অনেক সহজ।</h1>
+        <p class="lead hero-lead">
+          গ্যাস সিলিন্ডার আর পানির জারের দোকানের জন্য বানানো সহজ হিসাবের অ্যাপ।<br class="br-wide" />
+          বড় বোতাম, বড় লেখা, ইন্টারনেট ছাড়াও চলে।
+        </p>
+        <div class="cta-row">
+          <a class="btn primary large" href="./assets/HisabGhor-v1.0.3.apk" download>অ্যান্ড্রয়েড অ্যাপ নামান</a>
+          <a class="btn ghost" href="#screens">স্ক্রিনশট দেখুন</a>
+        </div>
+        <p class="fineprint">Android ৬.০ বা তার উপরে · ৪.৬ MB · বিনামূল্যে</p>
+        <div class="hero-stage">
+          <figure class="phone hero-phone">
+            <img src="./screenshots/01-home.png" width="390" height="844" alt="হিসাব ঘর অ্যাপের হোম স্ক্রিন: বিক্রি, মাল আসলো, ক্রেতার বাকি আর হিসাব বোতাম" />
+          </figure>
+        </div>
+      </section>
+
+      <!-- Dark tile: Sell & stock in -->
+      <section class="tile tile-dark">
+        <p class="eyebrow on-dark">বিক্রি ও মাল আসলো</p>
+        <h2 class="display-lg">বড় বোতাম।<br />এক চাপেই কাজ।</h2>
+        <p class="lead on-dark">
+          বিক্রি, মাল আসলো, ক্রেতার বাকি, হিসাব—চারটি বড় বোতাম।<br class="br-wide" />
+          বিক্রি লিখতে লাগে মাত্র কয়েকটি চাপ।
+        </p>
+        <div class="tile-phones">
+          <figure class="phone">
+            <img src="./screenshots/03-sell-form.png" width="390" height="844" loading="lazy" alt="বিক্রির ফর্ম: দাম, পরিমাণ, খালি ফেরত আর বড় ক্যালকুলেটর" />
+          </figure>
+          <figure class="phone">
+            <img src="./screenshots/04-stockin.png" width="390" height="844" loading="lazy" alt="মাল আসলো স্ক্রিনে সাপ্লায়ারের বড় বোতামগুলো" />
+          </figure>
+        </div>
+      </section>
+
+      <!-- Parchment tile: Supplier ledger -->
+      <section class="tile tile-parchment">
+        <p class="eyebrow">সাপ্লায়ার খাতা</p>
+        <h2 class="display-lg">কে কত মাল দিল,<br />কত বাকি—সব পরিষ্কার।</h2>
+        <p class="lead">
+          মাল আসলোতে সাপ্লায়ার বেছে নিন—বড় বোতাম, সাম্প্রতিক সাপ্লায়ার আগে।<br class="br-wide" />
+          প্রতিটি সাপ্লায়ারের আলাদা খাতা: মাল কেনা, টাকা দেওয়া, সাপ্লায়ার বাকি,<br class="br-wide" />
+          আর দেওয়া খালি সিলিন্ডার বা জারের হিসাব।
+        </p>
+        <div class="tile-phones">
+          <figure class="phone">
+            <img src="./screenshots/06-supplier-detail.png" width="390" height="844" loading="lazy" alt="সাপ্লায়ার খাতা: মোট কেনা, পরিশোধ, সাপ্লায়ার বাকি আর খালি সিলিন্ডারের হিসাব" />
+          </figure>
+          <figure class="phone">
+            <img src="./screenshots/07-due.png" width="390" height="844" loading="lazy" alt="ক্রেতার বাকির তালিকা—সাপ্লায়ার বাকি থেকে আলাদা" />
+          </figure>
+        </div>
+      </section>
+
+      <!-- White tile: Accounts & profit -->
+      <section class="tile tile-light">
+        <p class="eyebrow">হিসাব ও লাভ</p>
+        <h2 class="display-lg">মাসের শেষে<br />হিসাব মিলিয়ে নিন।</h2>
+        <p class="lead">
+          বিক্রি, হাতে আসা টাকা, লাভ, স্টক আর আগের মাসের সাথে তুলনা—সব এক জায়গায়।<br class="br-wide" />
+          ভুল হলে যেকোনো এন্ট্রি বদলানো বা বাতিল করা যায়। পুরোনো হিসাব মুছে যায় না।
+        </p>
+        <div class="hero-stage tight">
+          <figure class="phone">
+            <img src="./screenshots/09-accounts.png" width="390" height="844" loading="lazy" alt="হিসাব স্ক্রিন: বিক্রি, লাভ, ক্রেতার বাকি, সাপ্লায়ার বাকি আর এখনকার স্টক" />
+          </figure>
+        </div>
+      </section>
+
+      <!-- Screens gallery -->
+      <section class="tile tile-parchment" id="screens">
+        <p class="eyebrow">স্ক্রিনশট</p>
+        <h2 class="display-lg">আসল অ্যাপ, এক নজরে।</h2>
+        <p class="lead">স্ক্রিনগুলো আসল অ্যাপ থেকে তোলা।</p>
+        <div class="screen-grid">
+          <figure class="screen-card">
+            <div class="phone thumb"><img src="./screenshots/01-home.png" width="390" height="844" loading="lazy" alt="হোম স্ক্রিন" /></div>
+            <figcaption><b>হোম</b><span>চারটি বড় বোতাম, মোট স্টক আর শেষ ব্যাকআপ।</span></figcaption>
+          </figure>
+          <figure class="screen-card">
+            <div class="phone thumb"><img src="./screenshots/02-sell-pick.png" width="390" height="844" loading="lazy" alt="বিক্রির মাল বাছাই" /></div>
+            <figcaption><b>মাল বাছাই</b><span>ভরা স্টক আর দাম একসাথে দেখা যায়।</span></figcaption>
+          </figure>
+          <figure class="screen-card">
+            <div class="phone thumb"><img src="./screenshots/03-sell-form.png" width="390" height="844" loading="lazy" alt="বিক্রির ফর্ম" /></div>
+            <figcaption><b>বিক্রি</b><span>দাম, পরিমাণ, খালি ফেরত আর জমা টাকা।</span></figcaption>
+          </figure>
+          <figure class="screen-card">
+            <div class="phone thumb"><img src="./screenshots/04-stockin.png" width="390" height="844" loading="lazy" alt="মাল আসলোতে সাপ্লায়ার বাছাই" /></div>
+            <figcaption><b>মাল আসলো</b><span>সাপ্লায়ার বেছে নিন, নতুন সাপ্লায়ারও যোগ করুন।</span></figcaption>
+          </figure>
+          <figure class="screen-card">
+            <div class="phone thumb"><img src="./screenshots/06-supplier-detail.png" width="390" height="844" loading="lazy" alt="সাপ্লায়ার খাতা" /></div>
+            <figcaption><b>সাপ্লায়ার খাতা</b><span>কেনা, দেওয়া, বাকি আর খালির হিসাব।</span></figcaption>
+          </figure>
+          <figure class="screen-card">
+            <div class="phone thumb"><img src="./screenshots/07-due.png" width="390" height="844" loading="lazy" alt="ক্রেতার বাকি" /></div>
+            <figcaption><b>ক্রেতার বাকি</b><span>কার কাছে কত বাকি আর কত খালি আছে।</span></figcaption>
+          </figure>
+          <figure class="screen-card">
+            <div class="phone thumb"><img src="./screenshots/08-customer-detail.png" width="390" height="844" loading="lazy" alt="ক্রেতার খাতা" /></div>
+            <figcaption><b>ক্রেতার খাতা</b><span>টাকা নিন, খালি ফেরত নিন, ইতিহাস দেখুন।</span></figcaption>
+          </figure>
+          <figure class="screen-card">
+            <div class="phone thumb"><img src="./screenshots/09-accounts.png" width="390" height="844" loading="lazy" alt="হিসাব ও স্টক" /></div>
+            <figcaption><b>হিসাব</b><span>বিক্রি, লাভ, বাকি আর স্টক একসাথে।</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Feature utility cards -->
+      <section class="tile tile-light" id="features">
+        <p class="eyebrow">ফিচার</p>
+        <h2 class="display-lg">যা যা আছে ভেতরে।</h2>
+        <p class="lead">দোকানের প্রতিদিনের কাজের জন্য যা দরকার, সবই আছে।</p>
+        <div class="feature-grid">
+          <article class="utility-card">
+            <span class="ico" aria-hidden="true">📶</span>
+            <h3>ইন্টারনেট ছাড়াও চলে</h3>
+            <p>দোকানে নেট না থাকলেও বিক্রি, বাকি আর স্টকের হিসাব চলবে। সব তথ্য ফোনেই থাকে।</p>
+          </article>
+          <article class="utility-card">
+            <span class="ico" aria-hidden="true">☁️</span>
+            <h3>Google Drive ব্যাকআপ</h3>
+            <p>আপনার নিজের Drive-এর “Hisab Ghor” ফোল্ডারে প্রতিদিন ব্যাকআপ হয়। ফোন হারালেও হিসাব থাকে।</p>
+          </article>
+          <article class="utility-card">
+            <span class="ico" aria-hidden="true">📊</span>
+            <h3>Excel রিপোর্ট</h3>
+            <p>মাসের হিসাব Excel ফাইলে নামান। Summary, Sales, Stock In, Payments, Dues, Suppliers, Stock—সব শিট থাকে।</p>
+          </article>
+          <article class="utility-card">
+            <span class="ico" aria-hidden="true">🏭</span>
+            <h3>সাপ্লায়ার খাতা</h3>
+            <p>সাপ্লায়ার যোগ, বদল আর লুকানোর সুবিধা। প্রতিজনের কেনা মাল, দেওয়া টাকা আর বাকি আলাদা দেখা যায়।</p>
+          </article>
+          <article class="utility-card">
+            <span class="ico" aria-hidden="true">👥</span>
+            <h3>ক্রেতার বাকি</h3>
+            <p>কার কাছে কত বাকি, কত খালি সিলিন্ডার বা জার আছে—সব এক জায়গায়। টাকা নিলে বাকি নিজেই কমে।</p>
+          </article>
+          <article class="utility-card">
+            <span class="ico" aria-hidden="true">💰</span>
+            <h3>লাভ ও মাস তুলনা</h3>
+            <p>কোন মালে কত লাভ হলো, আগের মাসের চেয়ে বিক্রি কমল কি বাড়ল—সব দেখায়। কারণ লিখে রাখা যায়।</p>
+          </article>
+          <article class="utility-card">
+            <span class="ico" aria-hidden="true">✏️</span>
+            <h3>ভুল সংশোধন</h3>
+            <p>ভুল হলে যেকোনো বিক্রি, মাল আসা বা জমা বদলানো যায়। বাতিল করলে রেকর্ড থাকে, হিসাব নিজেই ঠিক হয়।</p>
+          </article>
+          <article class="utility-card">
+            <span class="ico" aria-hidden="true">🔄</span>
+            <h3>ফোন বদলালেও রিস্টোর</h3>
+            <p>নতুন ফোনে Google দিয়ে সাইন ইন করুন। যেকোনো ব্যাকআপ বেছে রিস্টোর করা যায়, আগে জানতে চাইবে।</p>
+          </article>
+          <article class="utility-card">
+            <span class="ico" aria-hidden="true">🔤</span>
+            <h3>বাংলা ও ইংরেজি</h3>
+            <p>বড় লেখা আর বড় বোতাম। এক চাপে বাংলা থেকে ইংরেজিতে বদলানো যায়।</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Backup tile: dark -->
+      <section class="tile tile-dark backup" id="backup">
+        <p class="eyebrow on-dark">ব্যাকআপ ও রিস্টোর</p>
+        <h2 class="display-lg">হিসাব থাকবে নিরাপদে,<br />ফোন বদলালেও।</h2>
+        <p class="lead on-dark">
+          প্রতিদিনের হিসাব আপনার নিজের Google Drive-এ নিজে থেকেই জমা হয়।<br class="br-wide" />
+          ফাইলের নামেই থাকে কোন দিনের হিসাব আর কবে ব্যাকআপ হয়েছে।
+        </p>
+        <div class="backup-grid">
+          <article class="dark-card">
+            <h3>প্রতিদিনের ব্যাকআপ</h3>
+            <code>HisabGhor_Backup_2026-12-01_to_2026-12-25_on-2026-12-25_10-30.xlsx</code>
+            <p>সর্বশেষ দুটি কপি থাকে। পুরোনো দৈনিক কপি নিজে থেকেই মুছে যায়।</p>
+          </article>
+          <article class="dark-card">
+            <h3>মাসের ফাইল</h3>
+            <code>HisabGhor_December_2026_2026-12-01_to_2026-12-25_on-2026-12-31.xlsx</code>
+            <p>প্রতি মাসে একটি ফাইল। কখনো বদলানো বা মুছেফেলা হয় না।</p>
+          </article>
+          <article class="dark-card">
+            <h3>ফাইলের ভেতরে</h3>
+            <ul>
+              <li>দোকানের নাম আর অ্যাকাউন্টের ইমেইল</li>
+              <li>কোন তারিখ থেকে কোন তারিখের হিসাব</li>
+              <li>ব্যাকআপের তারিখ ও সময় (ঢাকা)</li>
+              <li>কতগুলো রেকর্ড আছে—মাল, ক্রেতা, সাপ্লায়ার, বিক্রি, মাল আসা, জমা</li>
+            </ul>
+          </article>
+          <article class="dark-card">
+            <h3>যেকোনো ব্যাকআপ ফেরত</h3>
+            <p>
+              নতুন ফোনে সাইন ইন করলেই ব্যাকআপের তালিকা আসে—নতুন আগে। নাম, কোন দিনের হিসাব আর ব্যাকআপের তারিখ দেখে
+              বেছে নিন। রিস্টোরের আগে একবার জানতে চাইবে।
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Download tile -->
+      <section class="tile tile-parchment download" id="download">
+        <img class="app-icon" src="./assets/icon-512.png" width="120" height="120" alt="হিসাব ঘর অ্যাপের আইকন" />
+        <h2 class="display-lg">আজই শুরু করুন।</h2>
+        <p class="lead">ফোনে নামিয়ে নিন। কয়েক মিনিটেই দোকানের হিসাব শুরু।</p>
+        <div class="cta-row">
+          <a class="btn primary large" href="./assets/HisabGhor-v1.0.3.apk" download>HisabGhor-v1.0.3.apk নামান</a>
+          <a class="btn ghost" href="https://github.com/rakibulsagor/hisab-ghor" target="_blank" rel="noopener">GitHub-এ দেখুন</a>
+        </div>
+        <p class="fineprint">সংস্করণ ১.০.৩ · Android ৬.০+ · ৪.৬ MB · অফলাইন · বিনামূল্যে</p>
+        <div class="steps">
+          <article class="utility-card step">
+            <span class="step-num">১</span>
+            <h3>APK নামান</h3>
+            <p>উপরের বোতাম চেপে ফাইলটি ফোনে নামান।</p>
+          </article>
+          <article class="utility-card step">
+            <span class="step-num">২</span>
+            <h3>ইনস্টল দিন</h3>
+            <p>ফাইল খুলে Install চাপুন। দরকার হলে “Install unknown apps” অনুমতি দিন।</p>
+          </article>
+          <article class="utility-card step">
+            <span class="step-num">৩</span>
+            <h3>Google দিয়ে সাইন ইন</h3>
+            <p>ফোনের Google অ্যাকাউন্ট বেছে নিন। পুরোনো ব্যাকআপ থাকলে নিজেই ফিরে আসবে।</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="footer-inner">
+          <div class="footer-brand">
+            <a class="footer-logo" href="#top">
+              <img src="./assets/logo.svg" alt="" width="32" height="32" />
+              <span>হিসাব ঘর</span>
+            </a>
+            <p>গ্যাস সিলিন্ডার আর পানির জারের দোকানের সহজ হিসাব। সব হিসাব আপনার ফোনে, ব্যাকআপ আপনার Google Drive-এ।</p>
+          </div>
+          <div class="footer-col">
+            <h4>অ্যাপ</h4>
+            <a href="#overview">পরিচিতি</a>
+            <a href="#features">ফিচার</a>
+            <a href="#screens">স্ক্রিনশট</a>
+            <a href="#download">ডাউনলোড</a>
+          </div>
+          <div class="footer-col">
+            <h4>ব্যাকআপ</h4>
+            <a href="#backup">ড্রাইভ ব্যাকআপ</a>
+            <a href="#backup">ফাইলের নাম</a>
+            <a href="#backup">রিস্টোর</a>
+            <a href="#backup">Excel রিপোর্ট</a>
+          </div>
+          <div class="footer-col">
+            <h4>রিসোর্স</h4>
+            <a href="https://github.com/rakibulsagor/hisab-ghor" target="_blank" rel="noopener">GitHub রিপো</a>
+            <a href="./assets/HisabGhor-v1.0.3.apk" download>সর্বশেষ APK</a>
+          </div>
+        </div>
+        <div class="footer-legal">
+          <span>© ২০২৬ হিসাব ঘর। সর্বস্বত্ব সংরক্ষিত।</span>
+          <span>বাংলাদেশে বানানো · টাকা (৳) · ঢাকা সময়</span>
+        </div>
+      </footer>
+    </main>
   </body>
 </html>
