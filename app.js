@@ -5,14 +5,15 @@
     el.dataset.bn = el.innerHTML;
   });
 
+  var descEl = document.querySelector('meta[name="description"]');
   var meta = {
     bn: {
-      title: 'হিসাব ঘর — গ্যাস ও পানির দোকানের হিসাব',
-      desc: 'গ্যাস সিলিন্ডার আর পানির জারের দোকানের জন্য বানানো সহজ হিসাবের অ্যাপ। বিক্রি, মাল আসলো, ক্রেতার বাকি, সাপ্লায়ার খাতা, লাভ আর Google Drive ব্যাকআপ—সব এক অ্যাপে, অফলাইনে।',
+      title: document.title,
+      desc: descEl ? descEl.getAttribute('content') : '',
     },
     en: {
-      title: 'Hisab Ghor — Accounting for Gas & Water Shops',
-      desc: 'A simple accounting app made for gas cylinder and water jar shops. Sales, stock in, customer dues, supplier ledger, profit and Google Drive backup—all in one app, offline.',
+      title: html.getAttribute('data-en-title') || document.title,
+      desc: html.getAttribute('data-en-desc') || (descEl ? descEl.getAttribute('content') : ''),
     },
   };
 
@@ -46,8 +47,7 @@
     });
     html.lang = en ? 'en' : 'bn';
     document.title = meta[lang].title;
-    var d = document.querySelector('meta[name="description"]');
-    if (d) d.setAttribute('content', meta[lang].desc);
+    if (descEl) descEl.setAttribute('content', meta[lang].desc);
     if (langBtn) {
       langBtn.textContent = en ? 'বাং' : 'EN';
       langBtn.setAttribute('aria-label', en ? 'বাংলায় দেখুন' : 'Switch to English');
