@@ -8,7 +8,7 @@
       name="description"
       content="গ্যাস সিলিন্ডার আর পানির জারের দোকানের জন্য বানানো সহজ হিসাবের অ্যাপ। বিক্রি, মাল আসলো, ক্রেতার বাকি, সাপ্লায়ার খাতা, লাভ আর Google Drive ব্যাকআপ—সব এক অ্যাপে, অফলাইনে।"
     />
-    <meta name="theme-color" content="#000000" />
+    <meta name="theme-color" content="#ffffff" />
     <link rel="icon" type="image/svg+xml" href="./assets/logo.svg" />
     <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
     <link rel="stylesheet" href="./styles.css" />
@@ -22,214 +22,247 @@
           <span>হিসাব ঘর</span>
         </a>
         <div class="subnav-links">
-          <a href="#overview">পরিচিতি</a>
-          <a href="#features">ফিচার</a>
-          <a href="#screens">স্ক্রিনশট</a>
-          <a href="#backup">ব্যাকআপ</a>
+          <a href="#overview" data-en="Overview">পরিচিতি</a>
+          <a href="#features" data-en="Features">ফিচার</a>
+          <a href="#screens" data-en="Screenshots">স্ক্রিনশট</a>
+          <a href="#backup" data-en="Backup">ব্যাকআপ</a>
         </div>
-        <a class="btn primary small" href="#download">অ্যাপ নামান</a>
+        <div class="nav-tools">
+          <button class="tool-btn" id="langToggle" type="button" aria-label="Switch to English">EN</button>
+          <button class="tool-btn theme-btn" id="themeToggle" type="button" aria-label="ডার্ক মোডে দেখুন">
+            <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
+            </svg>
+            <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.2" />
+              <path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6" />
+            </svg>
+          </button>
+        </div>
+        <a class="btn primary small" href="#download" data-en="Download app">অ্যাপ নামান</a>
       </div>
     </div>
 
     <main id="top">
       <!-- Hero tile: light -->
       <section class="tile tile-light hero" id="overview">
-        <p class="eyebrow">হিসাব ঘর · সংস্করণ ১.০.৩</p>
-        <h1 class="hero-display">দোকানের হিসাব,<br />এখন অনেক সহজ।</h1>
-        <p class="lead hero-lead">
+        <p class="eyebrow" data-en="Hisab Ghor · Version 1.0.3">হিসাব ঘর · সংস্করণ ১.০.৩</p>
+        <h1 class="hero-display" data-en="Shop accounting,<br />now much easier.">দোকানের হিসাব,<br />এখন অনেক সহজ।</h1>
+        <p
+          class="lead hero-lead"
+          data-en="A simple accounting app made for gas cylinder and water jar shops.<br class='br-wide' /> Big buttons, big text, works without internet."
+        >
           গ্যাস সিলিন্ডার আর পানির জারের দোকানের জন্য বানানো সহজ হিসাবের অ্যাপ।<br class="br-wide" />
           বড় বোতাম, বড় লেখা, ইন্টারনেট ছাড়াও চলে।
         </p>
         <div class="cta-row">
-          <a class="btn primary large" href="./assets/HisabGhor-v1.0.3.apk" download>অ্যান্ড্রয়েড অ্যাপ নামান</a>
-          <a class="btn ghost" href="#screens">স্ক্রিনশট দেখুন</a>
+          <a class="btn primary large" href="./assets/HisabGhor-v1.0.3.apk" download data-en="Download Android app">অ্যান্ড্রয়েড অ্যাপ নামান</a>
+          <a class="btn ghost" href="#screens" data-en="See screenshots">স্ক্রিনশট দেখুন</a>
         </div>
-        <p class="fineprint">Android ৬.০ বা তার উপরে · ৪.৬ MB · বিনামূল্যে</p>
+        <p class="fineprint" data-en="Android 6.0 or later · 4.6 MB · Free">Android ৬.০ বা তার উপরে · ৪.৬ MB · বিনামূল্যে</p>
         <div class="hero-stage">
           <figure class="phone hero-phone">
-            <img src="./screenshots/01-home.png" width="390" height="844" alt="হিসাব ঘর অ্যাপের হোম স্ক্রিন: বিক্রি, মাল আসলো, ক্রেতার বাকি আর হিসাব বোতাম" />
+            <div class="sb" aria-hidden="true"><span class="sb-time">10:30</span><span class="sb-icons"><svg viewBox="0 0 16 12"><rect x="0" y="8" width="2.6" height="4" rx=".6"/><rect x="4.4" y="5.6" width="2.6" height="6.4" rx=".6"/><rect x="8.8" y="3" width="2.6" height="9" rx=".6"/><rect x="13.2" y=".4" width="2.6" height="11.6" rx=".6"/></svg><svg viewBox="0 0 16 12"><path d="M8 11.4 5 8.2a4.3 4.3 0 0 1 6 0L8 11.4Z"/><path d="M2.8 5.8a7.5 7.5 0 0 1 10.4 0l-1.4 1.5a5.5 5.5 0 0 0-7.6 0L2.8 5.8Z"/><path d="M.6 3.5a10.7 10.7 0 0 1 14.8 0l-1.4 1.5a8.7 8.7 0 0 0-12 0L.6 3.5Z"/></svg><svg viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.2" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="2.2" y="2.2" width="15.5" height="7.6" rx="1.6"/><rect x="23.6" y="3.9" width="1.8" height="4.2" rx=".9"/></svg></span><span class="sb-cam"></span></div>
+            <img src="./screenshots/01-home.png" width="1080" height="2340" alt="হিসাব ঘর অ্যাপের হোম স্ক্রিন: বিক্রি, মাল আসলো, ক্রেতার বাকি আর হিসাব বোতাম" />
           </figure>
         </div>
       </section>
 
       <!-- Dark tile: Sell & stock in -->
       <section class="tile tile-dark">
-        <p class="eyebrow on-dark">বিক্রি ও মাল আসলো</p>
-        <h2 class="display-lg">বড় বোতাম।<br />এক চাপেই কাজ।</h2>
-        <p class="lead on-dark">
+        <p class="eyebrow on-dark" data-en="Sales &amp; Stock In">বিক্রি ও মাল আসলো</p>
+        <h2 class="display-lg" data-en="Big buttons.<br />One tap to work.">বড় বোতাম।<br />এক চাপেই কাজ।</h2>
+        <p
+          class="lead on-dark"
+          data-en="Sales, Stock In, Customer dues, Accounts—four big buttons.<br class='br-wide' /> Recording a sale takes only a few taps."
+        >
           বিক্রি, মাল আসলো, ক্রেতার বাকি, হিসাব—চারটি বড় বোতাম।<br class="br-wide" />
           বিক্রি লিখতে লাগে মাত্র কয়েকটি চাপ।
         </p>
         <div class="tile-phones">
           <figure class="phone">
-            <img src="./screenshots/03-sell-form.png" width="390" height="844" loading="lazy" alt="বিক্রির ফর্ম: দাম, পরিমাণ, খালি ফেরত আর বড় ক্যালকুলেটর" />
+            <div class="sb" aria-hidden="true"><span class="sb-time">10:30</span><span class="sb-icons"><svg viewBox="0 0 16 12"><rect x="0" y="8" width="2.6" height="4" rx=".6"/><rect x="4.4" y="5.6" width="2.6" height="6.4" rx=".6"/><rect x="8.8" y="3" width="2.6" height="9" rx=".6"/><rect x="13.2" y=".4" width="2.6" height="11.6" rx=".6"/></svg><svg viewBox="0 0 16 12"><path d="M8 11.4 5 8.2a4.3 4.3 0 0 1 6 0L8 11.4Z"/><path d="M2.8 5.8a7.5 7.5 0 0 1 10.4 0l-1.4 1.5a5.5 5.5 0 0 0-7.6 0L2.8 5.8Z"/><path d="M.6 3.5a10.7 10.7 0 0 1 14.8 0l-1.4 1.5a8.7 8.7 0 0 0-12 0L.6 3.5Z"/></svg><svg viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.2" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="2.2" y="2.2" width="15.5" height="7.6" rx="1.6"/><rect x="23.6" y="3.9" width="1.8" height="4.2" rx=".9"/></svg></span><span class="sb-cam"></span></div>
+            <img src="./screenshots/03-sell-form.png" width="1080" height="2340" loading="lazy" alt="বিক্রির ফর্ম: দাম, পরিমাণ, খালি ফেরত আর বড় ক্যালকুলেটর" />
           </figure>
           <figure class="phone">
-            <img src="./screenshots/04-stockin.png" width="390" height="844" loading="lazy" alt="মাল আসলো স্ক্রিনে সাপ্লায়ারের বড় বোতামগুলো" />
+            <div class="sb" aria-hidden="true"><span class="sb-time">10:30</span><span class="sb-icons"><svg viewBox="0 0 16 12"><rect x="0" y="8" width="2.6" height="4" rx=".6"/><rect x="4.4" y="5.6" width="2.6" height="6.4" rx=".6"/><rect x="8.8" y="3" width="2.6" height="9" rx=".6"/><rect x="13.2" y=".4" width="2.6" height="11.6" rx=".6"/></svg><svg viewBox="0 0 16 12"><path d="M8 11.4 5 8.2a4.3 4.3 0 0 1 6 0L8 11.4Z"/><path d="M2.8 5.8a7.5 7.5 0 0 1 10.4 0l-1.4 1.5a5.5 5.5 0 0 0-7.6 0L2.8 5.8Z"/><path d="M.6 3.5a10.7 10.7 0 0 1 14.8 0l-1.4 1.5a8.7 8.7 0 0 0-12 0L.6 3.5Z"/></svg><svg viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.2" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="2.2" y="2.2" width="15.5" height="7.6" rx="1.6"/><rect x="23.6" y="3.9" width="1.8" height="4.2" rx=".9"/></svg></span><span class="sb-cam"></span></div>
+            <img src="./screenshots/04-stockin.png" width="1080" height="2340" loading="lazy" alt="মাল আসলো স্ক্রিনে সাপ্লায়ারের বড় বোতামগুলো" />
           </figure>
         </div>
       </section>
 
       <!-- Parchment tile: Supplier ledger -->
       <section class="tile tile-parchment">
-        <p class="eyebrow">সাপ্লায়ার খাতা</p>
-        <h2 class="display-lg">কে কত মাল দিল,<br />কত বাকি—সব পরিষ্কার।</h2>
-        <p class="lead">
+        <p class="eyebrow" data-en="Supplier ledger">সাপ্লায়ার খাতা</p>
+        <h2 class="display-lg" data-en="Who supplied what,<br />how much is due—all clear.">কে কত মাল দিল,<br />কত বাকি—সব পরিষ্কার।</h2>
+        <p
+          class="lead"
+          data-en="Pick a supplier in Stock In—big buttons, recent suppliers first.<br class='br-wide' /> A separate ledger for each supplier: goods bought, money paid, supplier dues,<br class='br-wide' /> and empty cylinders or jars given."
+        >
           মাল আসলোতে সাপ্লায়ার বেছে নিন—বড় বোতাম, সাম্প্রতিক সাপ্লায়ার আগে।<br class="br-wide" />
           প্রতিটি সাপ্লায়ারের আলাদা খাতা: মাল কেনা, টাকা দেওয়া, সাপ্লায়ার বাকি,<br class="br-wide" />
           আর দেওয়া খালি সিলিন্ডার বা জারের হিসাব।
         </p>
         <div class="tile-phones">
           <figure class="phone">
-            <img src="./screenshots/06-supplier-detail.png" width="390" height="844" loading="lazy" alt="সাপ্লায়ার খাতা: মোট কেনা, পরিশোধ, সাপ্লায়ার বাকি আর খালি সিলিন্ডারের হিসাব" />
+            <div class="sb" aria-hidden="true"><span class="sb-time">10:30</span><span class="sb-icons"><svg viewBox="0 0 16 12"><rect x="0" y="8" width="2.6" height="4" rx=".6"/><rect x="4.4" y="5.6" width="2.6" height="6.4" rx=".6"/><rect x="8.8" y="3" width="2.6" height="9" rx=".6"/><rect x="13.2" y=".4" width="2.6" height="11.6" rx=".6"/></svg><svg viewBox="0 0 16 12"><path d="M8 11.4 5 8.2a4.3 4.3 0 0 1 6 0L8 11.4Z"/><path d="M2.8 5.8a7.5 7.5 0 0 1 10.4 0l-1.4 1.5a5.5 5.5 0 0 0-7.6 0L2.8 5.8Z"/><path d="M.6 3.5a10.7 10.7 0 0 1 14.8 0l-1.4 1.5a8.7 8.7 0 0 0-12 0L.6 3.5Z"/></svg><svg viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.2" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="2.2" y="2.2" width="15.5" height="7.6" rx="1.6"/><rect x="23.6" y="3.9" width="1.8" height="4.2" rx=".9"/></svg></span><span class="sb-cam"></span></div>
+            <img src="./screenshots/06-supplier-detail.png" width="1080" height="2340" loading="lazy" alt="সাপ্লায়ার খাতা: মোট কেনা, পরিশোধ, সাপ্লায়ার বাকি আর খালি সিলিন্ডারের হিসাব" />
           </figure>
           <figure class="phone">
-            <img src="./screenshots/07-due.png" width="390" height="844" loading="lazy" alt="ক্রেতার বাকির তালিকা—সাপ্লায়ার বাকি থেকে আলাদা" />
+            <div class="sb" aria-hidden="true"><span class="sb-time">10:30</span><span class="sb-icons"><svg viewBox="0 0 16 12"><rect x="0" y="8" width="2.6" height="4" rx=".6"/><rect x="4.4" y="5.6" width="2.6" height="6.4" rx=".6"/><rect x="8.8" y="3" width="2.6" height="9" rx=".6"/><rect x="13.2" y=".4" width="2.6" height="11.6" rx=".6"/></svg><svg viewBox="0 0 16 12"><path d="M8 11.4 5 8.2a4.3 4.3 0 0 1 6 0L8 11.4Z"/><path d="M2.8 5.8a7.5 7.5 0 0 1 10.4 0l-1.4 1.5a5.5 5.5 0 0 0-7.6 0L2.8 5.8Z"/><path d="M.6 3.5a10.7 10.7 0 0 1 14.8 0l-1.4 1.5a8.7 8.7 0 0 0-12 0L.6 3.5Z"/></svg><svg viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.2" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="2.2" y="2.2" width="15.5" height="7.6" rx="1.6"/><rect x="23.6" y="3.9" width="1.8" height="4.2" rx=".9"/></svg></span><span class="sb-cam"></span></div>
+            <img src="./screenshots/07-due.png" width="1080" height="2340" loading="lazy" alt="ক্রেতার বাকির তালিকা—সাপ্লায়ার বাকি থেকে আলাদা" />
           </figure>
         </div>
       </section>
 
       <!-- White tile: Accounts & profit -->
       <section class="tile tile-light">
-        <p class="eyebrow">হিসাব ও লাভ</p>
-        <h2 class="display-lg">মাসের শেষে<br />হিসাব মিলিয়ে নিন।</h2>
-        <p class="lead">
+        <p class="eyebrow" data-en="Accounts &amp; profit">হিসাব ও লাভ</p>
+        <h2 class="display-lg" data-en="At month end,<br />check your accounts.">মাসের শেষে<br />হিসাব মিলিয়ে নিন।</h2>
+        <p
+          class="lead"
+          data-en="Sales, cash received, profit, stock and comparison with last month—all in one place.<br class='br-wide' /> If there is a mistake, any entry can be edited or cancelled. Old records are never deleted."
+        >
           বিক্রি, হাতে আসা টাকা, লাভ, স্টক আর আগের মাসের সাথে তুলনা—সব এক জায়গায়।<br class="br-wide" />
           ভুল হলে যেকোনো এন্ট্রি বদলানো বা বাতিল করা যায়। পুরোনো হিসাব মুছে যায় না।
         </p>
         <div class="hero-stage tight">
           <figure class="phone">
-            <img src="./screenshots/09-accounts.png" width="390" height="844" loading="lazy" alt="হিসাব স্ক্রিন: বিক্রি, লাভ, ক্রেতার বাকি, সাপ্লায়ার বাকি আর এখনকার স্টক" />
+            <div class="sb" aria-hidden="true"><span class="sb-time">10:30</span><span class="sb-icons"><svg viewBox="0 0 16 12"><rect x="0" y="8" width="2.6" height="4" rx=".6"/><rect x="4.4" y="5.6" width="2.6" height="6.4" rx=".6"/><rect x="8.8" y="3" width="2.6" height="9" rx=".6"/><rect x="13.2" y=".4" width="2.6" height="11.6" rx=".6"/></svg><svg viewBox="0 0 16 12"><path d="M8 11.4 5 8.2a4.3 4.3 0 0 1 6 0L8 11.4Z"/><path d="M2.8 5.8a7.5 7.5 0 0 1 10.4 0l-1.4 1.5a5.5 5.5 0 0 0-7.6 0L2.8 5.8Z"/><path d="M.6 3.5a10.7 10.7 0 0 1 14.8 0l-1.4 1.5a8.7 8.7 0 0 0-12 0L.6 3.5Z"/></svg><svg viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.2" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="2.2" y="2.2" width="15.5" height="7.6" rx="1.6"/><rect x="23.6" y="3.9" width="1.8" height="4.2" rx=".9"/></svg></span><span class="sb-cam"></span></div>
+            <img src="./screenshots/09-accounts.png" width="1080" height="2340" loading="lazy" alt="হিসাব স্ক্রিন: বিক্রি, লাভ, ক্রেতার বাকি, সাপ্লায়ার বাকি আর এখনকার স্টক" />
           </figure>
         </div>
       </section>
 
       <!-- Screens gallery -->
       <section class="tile tile-parchment" id="screens">
-        <p class="eyebrow">স্ক্রিনশট</p>
-        <h2 class="display-lg">আসল অ্যাপ, এক নজরে।</h2>
-        <p class="lead">স্ক্রিনগুলো আসল অ্যাপ থেকে তোলা।</p>
+        <p class="eyebrow" data-en="Screenshots">স্ক্রিনশট</p>
+        <h2 class="display-lg" data-en="The real app, at a glance.">আসল অ্যাপ, এক নজরে।</h2>
+        <p class="lead" data-en="Real app screenshots taken on a Samsung Galaxy S26.">Samsung Galaxy S26-এ তোলা আসল অ্যাপের স্ক্রিনশট।</p>
         <div class="screen-grid">
           <figure class="screen-card">
-            <div class="phone thumb"><img src="./screenshots/01-home.png" width="390" height="844" loading="lazy" alt="হোম স্ক্রিন" /></div>
-            <figcaption><b>হোম</b><span>চারটি বড় বোতাম, মোট স্টক আর শেষ ব্যাকআপ।</span></figcaption>
+            <div class="phone thumb"><div class="sb" aria-hidden="true"><span class="sb-time">10:30</span><span class="sb-icons"><svg viewBox="0 0 16 12"><rect x="0" y="8" width="2.6" height="4" rx=".6"/><rect x="4.4" y="5.6" width="2.6" height="6.4" rx=".6"/><rect x="8.8" y="3" width="2.6" height="9" rx=".6"/><rect x="13.2" y=".4" width="2.6" height="11.6" rx=".6"/></svg><svg viewBox="0 0 16 12"><path d="M8 11.4 5 8.2a4.3 4.3 0 0 1 6 0L8 11.4Z"/><path d="M2.8 5.8a7.5 7.5 0 0 1 10.4 0l-1.4 1.5a5.5 5.5 0 0 0-7.6 0L2.8 5.8Z"/><path d="M.6 3.5a10.7 10.7 0 0 1 14.8 0l-1.4 1.5a8.7 8.7 0 0 0-12 0L.6 3.5Z"/></svg><svg viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.2" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="2.2" y="2.2" width="15.5" height="7.6" rx="1.6"/><rect x="23.6" y="3.9" width="1.8" height="4.2" rx=".9"/></svg></span><span class="sb-cam"></span></div><img src="./screenshots/01-home.png" width="1080" height="2340" loading="lazy" alt="হোম স্ক্রিন" /></div>
+            <figcaption><b data-en="Home">হোম</b><span data-en="Four big buttons, total stock and last backup.">চারটি বড় বোতাম, মোট স্টক আর শেষ ব্যাকআপ।</span></figcaption>
           </figure>
           <figure class="screen-card">
-            <div class="phone thumb"><img src="./screenshots/02-sell-pick.png" width="390" height="844" loading="lazy" alt="বিক্রির মাল বাছাই" /></div>
-            <figcaption><b>মাল বাছাই</b><span>ভরা স্টক আর দাম একসাথে দেখা যায়।</span></figcaption>
+            <div class="phone thumb"><div class="sb" aria-hidden="true"><span class="sb-time">10:30</span><span class="sb-icons"><svg viewBox="0 0 16 12"><rect x="0" y="8" width="2.6" height="4" rx=".6"/><rect x="4.4" y="5.6" width="2.6" height="6.4" rx=".6"/><rect x="8.8" y="3" width="2.6" height="9" rx=".6"/><rect x="13.2" y=".4" width="2.6" height="11.6" rx=".6"/></svg><svg viewBox="0 0 16 12"><path d="M8 11.4 5 8.2a4.3 4.3 0 0 1 6 0L8 11.4Z"/><path d="M2.8 5.8a7.5 7.5 0 0 1 10.4 0l-1.4 1.5a5.5 5.5 0 0 0-7.6 0L2.8 5.8Z"/><path d="M.6 3.5a10.7 10.7 0 0 1 14.8 0l-1.4 1.5a8.7 8.7 0 0 0-12 0L.6 3.5Z"/></svg><svg viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.2" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="2.2" y="2.2" width="15.5" height="7.6" rx="1.6"/><rect x="23.6" y="3.9" width="1.8" height="4.2" rx=".9"/></svg></span><span class="sb-cam"></span></div><img src="./screenshots/02-sell-pick.png" width="1080" height="2340" loading="lazy" alt="বিক্রির মাল বাছাই" /></div>
+            <figcaption><b data-en="Pick item">মাল বাছাই</b><span data-en="See filled stock and price together.">ভরা স্টক আর দাম একসাথে দেখা যায়।</span></figcaption>
           </figure>
           <figure class="screen-card">
-            <div class="phone thumb"><img src="./screenshots/03-sell-form.png" width="390" height="844" loading="lazy" alt="বিক্রির ফর্ম" /></div>
-            <figcaption><b>বিক্রি</b><span>দাম, পরিমাণ, খালি ফেরত আর জমা টাকা।</span></figcaption>
+            <div class="phone thumb"><div class="sb" aria-hidden="true"><span class="sb-time">10:30</span><span class="sb-icons"><svg viewBox="0 0 16 12"><rect x="0" y="8" width="2.6" height="4" rx=".6"/><rect x="4.4" y="5.6" width="2.6" height="6.4" rx=".6"/><rect x="8.8" y="3" width="2.6" height="9" rx=".6"/><rect x="13.2" y=".4" width="2.6" height="11.6" rx=".6"/></svg><svg viewBox="0 0 16 12"><path d="M8 11.4 5 8.2a4.3 4.3 0 0 1 6 0L8 11.4Z"/><path d="M2.8 5.8a7.5 7.5 0 0 1 10.4 0l-1.4 1.5a5.5 5.5 0 0 0-7.6 0L2.8 5.8Z"/><path d="M.6 3.5a10.7 10.7 0 0 1 14.8 0l-1.4 1.5a8.7 8.7 0 0 0-12 0L.6 3.5Z"/></svg><svg viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.2" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="2.2" y="2.2" width="15.5" height="7.6" rx="1.6"/><rect x="23.6" y="3.9" width="1.8" height="4.2" rx=".9"/></svg></span><span class="sb-cam"></span></div><img src="./screenshots/03-sell-form.png" width="1080" height="2340" loading="lazy" alt="বিক্রির ফর্ম" /></div>
+            <figcaption><b data-en="Sale">বিক্রি</b><span data-en="Price, quantity, empty return and cash received.">দাম, পরিমাণ, খালি ফেরত আর জমা টাকা।</span></figcaption>
           </figure>
           <figure class="screen-card">
-            <div class="phone thumb"><img src="./screenshots/04-stockin.png" width="390" height="844" loading="lazy" alt="মাল আসলোতে সাপ্লায়ার বাছাই" /></div>
-            <figcaption><b>মাল আসলো</b><span>সাপ্লায়ার বেছে নিন, নতুন সাপ্লায়ারও যোগ করুন।</span></figcaption>
+            <div class="phone thumb"><div class="sb" aria-hidden="true"><span class="sb-time">10:30</span><span class="sb-icons"><svg viewBox="0 0 16 12"><rect x="0" y="8" width="2.6" height="4" rx=".6"/><rect x="4.4" y="5.6" width="2.6" height="6.4" rx=".6"/><rect x="8.8" y="3" width="2.6" height="9" rx=".6"/><rect x="13.2" y=".4" width="2.6" height="11.6" rx=".6"/></svg><svg viewBox="0 0 16 12"><path d="M8 11.4 5 8.2a4.3 4.3 0 0 1 6 0L8 11.4Z"/><path d="M2.8 5.8a7.5 7.5 0 0 1 10.4 0l-1.4 1.5a5.5 5.5 0 0 0-7.6 0L2.8 5.8Z"/><path d="M.6 3.5a10.7 10.7 0 0 1 14.8 0l-1.4 1.5a8.7 8.7 0 0 0-12 0L.6 3.5Z"/></svg><svg viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.2" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="2.2" y="2.2" width="15.5" height="7.6" rx="1.6"/><rect x="23.6" y="3.9" width="1.8" height="4.2" rx=".9"/></svg></span><span class="sb-cam"></span></div><img src="./screenshots/04-stockin.png" width="1080" height="2340" loading="lazy" alt="মাল আসলোতে সাপ্লায়ার বাছাই" /></div>
+            <figcaption><b data-en="Stock In">মাল আসলো</b><span data-en="Pick a supplier, or add a new one.">সাপ্লায়ার বেছে নিন, নতুন সাপ্লায়ারও যোগ করুন।</span></figcaption>
           </figure>
           <figure class="screen-card">
-            <div class="phone thumb"><img src="./screenshots/06-supplier-detail.png" width="390" height="844" loading="lazy" alt="সাপ্লায়ার খাতা" /></div>
-            <figcaption><b>সাপ্লায়ার খাতা</b><span>কেনা, দেওয়া, বাকি আর খালির হিসাব।</span></figcaption>
+            <div class="phone thumb"><div class="sb" aria-hidden="true"><span class="sb-time">10:30</span><span class="sb-icons"><svg viewBox="0 0 16 12"><rect x="0" y="8" width="2.6" height="4" rx=".6"/><rect x="4.4" y="5.6" width="2.6" height="6.4" rx=".6"/><rect x="8.8" y="3" width="2.6" height="9" rx=".6"/><rect x="13.2" y=".4" width="2.6" height="11.6" rx=".6"/></svg><svg viewBox="0 0 16 12"><path d="M8 11.4 5 8.2a4.3 4.3 0 0 1 6 0L8 11.4Z"/><path d="M2.8 5.8a7.5 7.5 0 0 1 10.4 0l-1.4 1.5a5.5 5.5 0 0 0-7.6 0L2.8 5.8Z"/><path d="M.6 3.5a10.7 10.7 0 0 1 14.8 0l-1.4 1.5a8.7 8.7 0 0 0-12 0L.6 3.5Z"/></svg><svg viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.2" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="2.2" y="2.2" width="15.5" height="7.6" rx="1.6"/><rect x="23.6" y="3.9" width="1.8" height="4.2" rx=".9"/></svg></span><span class="sb-cam"></span></div><img src="./screenshots/06-supplier-detail.png" width="1080" height="2340" loading="lazy" alt="সাপ্লায়ার খাতা" /></div>
+            <figcaption><b data-en="Supplier ledger">সাপ্লায়ার খাতা</b><span data-en="Bought, paid, due and empty items.">কেনা, দেওয়া, বাকি আর খালির হিসাব।</span></figcaption>
           </figure>
           <figure class="screen-card">
-            <div class="phone thumb"><img src="./screenshots/07-due.png" width="390" height="844" loading="lazy" alt="ক্রেতার বাকি" /></div>
-            <figcaption><b>ক্রেতার বাকি</b><span>কার কাছে কত বাকি আর কত খালি আছে।</span></figcaption>
+            <div class="phone thumb"><div class="sb" aria-hidden="true"><span class="sb-time">10:30</span><span class="sb-icons"><svg viewBox="0 0 16 12"><rect x="0" y="8" width="2.6" height="4" rx=".6"/><rect x="4.4" y="5.6" width="2.6" height="6.4" rx=".6"/><rect x="8.8" y="3" width="2.6" height="9" rx=".6"/><rect x="13.2" y=".4" width="2.6" height="11.6" rx=".6"/></svg><svg viewBox="0 0 16 12"><path d="M8 11.4 5 8.2a4.3 4.3 0 0 1 6 0L8 11.4Z"/><path d="M2.8 5.8a7.5 7.5 0 0 1 10.4 0l-1.4 1.5a5.5 5.5 0 0 0-7.6 0L2.8 5.8Z"/><path d="M.6 3.5a10.7 10.7 0 0 1 14.8 0l-1.4 1.5a8.7 8.7 0 0 0-12 0L.6 3.5Z"/></svg><svg viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.2" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="2.2" y="2.2" width="15.5" height="7.6" rx="1.6"/><rect x="23.6" y="3.9" width="1.8" height="4.2" rx=".9"/></svg></span><span class="sb-cam"></span></div><img src="./screenshots/07-due.png" width="1080" height="2340" loading="lazy" alt="ক্রেতার বাকি" /></div>
+            <figcaption><b data-en="Customer dues">ক্রেতার বাকি</b><span data-en="Who owes how much and how many empties they hold.">কার কাছে কত বাকি আর কত খালি আছে।</span></figcaption>
           </figure>
           <figure class="screen-card">
-            <div class="phone thumb"><img src="./screenshots/08-customer-detail.png" width="390" height="844" loading="lazy" alt="ক্রেতার খাতা" /></div>
-            <figcaption><b>ক্রেতার খাতা</b><span>টাকা নিন, খালি ফেরত নিন, ইতিহাস দেখুন।</span></figcaption>
+            <div class="phone thumb"><div class="sb" aria-hidden="true"><span class="sb-time">10:30</span><span class="sb-icons"><svg viewBox="0 0 16 12"><rect x="0" y="8" width="2.6" height="4" rx=".6"/><rect x="4.4" y="5.6" width="2.6" height="6.4" rx=".6"/><rect x="8.8" y="3" width="2.6" height="9" rx=".6"/><rect x="13.2" y=".4" width="2.6" height="11.6" rx=".6"/></svg><svg viewBox="0 0 16 12"><path d="M8 11.4 5 8.2a4.3 4.3 0 0 1 6 0L8 11.4Z"/><path d="M2.8 5.8a7.5 7.5 0 0 1 10.4 0l-1.4 1.5a5.5 5.5 0 0 0-7.6 0L2.8 5.8Z"/><path d="M.6 3.5a10.7 10.7 0 0 1 14.8 0l-1.4 1.5a8.7 8.7 0 0 0-12 0L.6 3.5Z"/></svg><svg viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.2" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="2.2" y="2.2" width="15.5" height="7.6" rx="1.6"/><rect x="23.6" y="3.9" width="1.8" height="4.2" rx=".9"/></svg></span><span class="sb-cam"></span></div><img src="./screenshots/08-customer-detail.png" width="1080" height="2340" loading="lazy" alt="ক্রেতার খাতা" /></div>
+            <figcaption><b data-en="Customer ledger">ক্রেতার খাতা</b><span data-en="Take money, take empties back, see history.">টাকা নিন, খালি ফেরত নিন, ইতিহাস দেখুন।</span></figcaption>
           </figure>
           <figure class="screen-card">
-            <div class="phone thumb"><img src="./screenshots/09-accounts.png" width="390" height="844" loading="lazy" alt="হিসাব ও স্টক" /></div>
-            <figcaption><b>হিসাব</b><span>বিক্রি, লাভ, বাকি আর স্টক একসাথে।</span></figcaption>
+            <div class="phone thumb"><div class="sb" aria-hidden="true"><span class="sb-time">10:30</span><span class="sb-icons"><svg viewBox="0 0 16 12"><rect x="0" y="8" width="2.6" height="4" rx=".6"/><rect x="4.4" y="5.6" width="2.6" height="6.4" rx=".6"/><rect x="8.8" y="3" width="2.6" height="9" rx=".6"/><rect x="13.2" y=".4" width="2.6" height="11.6" rx=".6"/></svg><svg viewBox="0 0 16 12"><path d="M8 11.4 5 8.2a4.3 4.3 0 0 1 6 0L8 11.4Z"/><path d="M2.8 5.8a7.5 7.5 0 0 1 10.4 0l-1.4 1.5a5.5 5.5 0 0 0-7.6 0L2.8 5.8Z"/><path d="M.6 3.5a10.7 10.7 0 0 1 14.8 0l-1.4 1.5a8.7 8.7 0 0 0-12 0L.6 3.5Z"/></svg><svg viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.2" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="2.2" y="2.2" width="15.5" height="7.6" rx="1.6"/><rect x="23.6" y="3.9" width="1.8" height="4.2" rx=".9"/></svg></span><span class="sb-cam"></span></div><img src="./screenshots/09-accounts.png" width="1080" height="2340" loading="lazy" alt="হিসাব ও স্টক" /></div>
+            <figcaption><b data-en="Accounts">হিসাব</b><span data-en="Sales, profit, dues and stock together.">বিক্রি, লাভ, বাকি আর স্টক একসাথে।</span></figcaption>
           </figure>
         </div>
       </section>
 
       <!-- Feature utility cards -->
       <section class="tile tile-light" id="features">
-        <p class="eyebrow">ফিচার</p>
-        <h2 class="display-lg">যা যা আছে ভেতরে।</h2>
-        <p class="lead">দোকানের প্রতিদিনের কাজের জন্য যা দরকার, সবই আছে।</p>
+        <p class="eyebrow" data-en="Features">ফিচার</p>
+        <h2 class="display-lg" data-en="Everything inside.">যা যা আছে ভেতরে।</h2>
+        <p class="lead" data-en="Everything needed for the shop's daily work is here.">দোকানের প্রতিদিনের কাজের জন্য যা দরকার, সবই আছে।</p>
         <div class="feature-grid">
           <article class="utility-card">
             <span class="ico" aria-hidden="true">📶</span>
-            <h3>ইন্টারনেট ছাড়াও চলে</h3>
-            <p>দোকানে নেট না থাকলেও বিক্রি, বাকি আর স্টকের হিসাব চলবে। সব তথ্য ফোনেই থাকে।</p>
+            <h3 data-en="Works without internet">ইন্টারনেট ছাড়াও চলে</h3>
+            <p data-en="Sales, dues and stock still work when there is no internet at the shop. All data stays on the phone.">দোকানে নেট না থাকলেও বিক্রি, বাকি আর স্টকের হিসাব চলবে। সব তথ্য ফোনেই থাকে।</p>
           </article>
           <article class="utility-card">
             <span class="ico" aria-hidden="true">☁️</span>
-            <h3>Google Drive ব্যাকআপ</h3>
-            <p>আপনার নিজের Drive-এর “Hisab Ghor” ফোল্ডারে প্রতিদিন ব্যাকআপ হয়। ফোন হারালেও হিসাব থাকে।</p>
+            <h3 data-en="Google Drive backup">Google Drive ব্যাকআপ</h3>
+            <p data-en="Backs up every day to the “Hisab Ghor” folder in your own Drive. Your accounts survive a lost phone.">আপনার নিজের Drive-এর “Hisab Ghor” ফোল্ডারে প্রতিদিন ব্যাকআপ হয়। ফোন হারালেও হিসাব থাকে।</p>
           </article>
           <article class="utility-card">
             <span class="ico" aria-hidden="true">📊</span>
-            <h3>Excel রিপোর্ট</h3>
-            <p>মাসের হিসাব Excel ফাইলে নামান। Summary, Sales, Stock In, Payments, Dues, Suppliers, Stock—সব শিট থাকে।</p>
+            <h3 data-en="Excel report">Excel রিপোর্ট</h3>
+            <p data-en="Download the month's accounts as an Excel file. Summary, Sales, Stock In, Payments, Dues, Suppliers and Stock sheets are included.">মাসের হিসাব Excel ফাইলে নামান। Summary, Sales, Stock In, Payments, Dues, Suppliers, Stock—সব শিট থাকে।</p>
           </article>
           <article class="utility-card">
             <span class="ico" aria-hidden="true">🏭</span>
-            <h3>সাপ্লায়ার খাতা</h3>
-            <p>সাপ্লায়ার যোগ, বদল আর লুকানোর সুবিধা। প্রতিজনের কেনা মাল, দেওয়া টাকা আর বাকি আলাদা দেখা যায়।</p>
+            <h3 data-en="Supplier ledger">সাপ্লায়ার খাতা</h3>
+            <p data-en="Add, edit and hide suppliers. See each one's goods bought, money paid and dues separately.">সাপ্লায়ার যোগ, বদল আর লুকানোর সুবিধা। প্রতিজনের কেনা মাল, দেওয়া টাকা আর বাকি আলাদা দেখা যায়।</p>
           </article>
           <article class="utility-card">
             <span class="ico" aria-hidden="true">👥</span>
-            <h3>ক্রেতার বাকি</h3>
-            <p>কার কাছে কত বাকি, কত খালি সিলিন্ডার বা জার আছে—সব এক জায়গায়। টাকা নিলে বাকি নিজেই কমে।</p>
+            <h3 data-en="Customer dues">ক্রেতার বাকি</h3>
+            <p data-en="Who owes how much and how many empty cylinders or jars they hold—all in one place. Taking money reduces the due automatically.">কার কাছে কত বাকি, কত খালি সিলিন্ডার বা জার আছে—সব এক জায়গায়। টাকা নিলে বাকি নিজেই কমে।</p>
           </article>
           <article class="utility-card">
             <span class="ico" aria-hidden="true">💰</span>
-            <h3>লাভ ও মাস তুলনা</h3>
-            <p>কোন মালে কত লাভ হলো, আগের মাসের চেয়ে বিক্রি কমল কি বাড়ল—সব দেখায়। কারণ লিখে রাখা যায়।</p>
+            <h3 data-en="Profit &amp; month comparison">লাভ ও মাস তুলনা</h3>
+            <p data-en="See profit per item and whether sales rose or fell from last month. You can note the reason.">কোন মালে কত লাভ হলো, আগের মাসের চেয়ে বিক্রি কমল কি বাড়ল—সব দেখায়। কারণ লিখে রাখা যায়।</p>
           </article>
           <article class="utility-card">
             <span class="ico" aria-hidden="true">✏️</span>
-            <h3>ভুল সংশোধন</h3>
-            <p>ভুল হলে যেকোনো বিক্রি, মাল আসা বা জমা বদলানো যায়। বাতিল করলে রেকর্ড থাকে, হিসাব নিজেই ঠিক হয়।</p>
+            <h3 data-en="Fix mistakes">ভুল সংশোধন</h3>
+            <p data-en="Any sale, stock in or payment can be edited. Cancelling keeps the record, and totals correct themselves.">ভুল হলে যেকোনো বিক্রি, মাল আসা বা জমা বদলানো যায়। বাতিল করলে রেকর্ড থাকে, হিসাব নিজেই ঠিক হয়।</p>
           </article>
           <article class="utility-card">
             <span class="ico" aria-hidden="true">🔄</span>
-            <h3>ফোন বদলালেও রিস্টোর</h3>
-            <p>নতুন ফোনে Google দিয়ে সাইন ইন করুন। যেকোনো ব্যাকআপ বেছে রিস্টোর করা যায়, আগে জানতে চাইবে।</p>
+            <h3 data-en="Restore on a new phone">ফোন বদলালেও রিস্টোর</h3>
+            <p data-en="Sign in with Google on a new phone. Pick any backup to restore; the app asks first.">নতুন ফোনে Google দিয়ে সাইন ইন করুন। যেকোনো ব্যাকআপ বেছে রিস্টোর করা যায়, আগে জানতে চাইবে।</p>
           </article>
           <article class="utility-card">
             <span class="ico" aria-hidden="true">🔤</span>
-            <h3>বাংলা ও ইংরেজি</h3>
-            <p>বড় লেখা আর বড় বোতাম। এক চাপে বাংলা থেকে ইংরেজিতে বদলানো যায়।</p>
+            <h3 data-en="Bangla &amp; English">বাংলা ও ইংরেজি</h3>
+            <p data-en="Big text and big buttons. Switch from Bangla to English with one tap.">বড় লেখা আর বড় বোতাম। এক চাপে বাংলা থেকে ইংরেজিতে বদলানো যায়।</p>
           </article>
         </div>
       </section>
 
       <!-- Backup tile: dark -->
       <section class="tile tile-dark backup" id="backup">
-        <p class="eyebrow on-dark">ব্যাকআপ ও রিস্টোর</p>
-        <h2 class="display-lg">হিসাব থাকবে নিরাপদে,<br />ফোন বদলালেও।</h2>
-        <p class="lead on-dark">
+        <p class="eyebrow on-dark" data-en="Backup &amp; restore">ব্যাকআপ ও রিস্টোর</p>
+        <h2 class="display-lg" data-en="Your accounts stay safe,<br />even on a new phone.">হিসাব থাকবে নিরাপদে,<br />ফোন বদলালেও।</h2>
+        <p
+          class="lead on-dark"
+          data-en="Daily accounts are saved automatically to your own Google Drive.<br class='br-wide' /> The file name shows which days are covered and when the backup was made."
+        >
           প্রতিদিনের হিসাব আপনার নিজের Google Drive-এ নিজে থেকেই জমা হয়।<br class="br-wide" />
           ফাইলের নামেই থাকে কোন দিনের হিসাব আর কবে ব্যাকআপ হয়েছে।
         </p>
         <div class="backup-grid">
           <article class="dark-card">
-            <h3>প্রতিদিনের ব্যাকআপ</h3>
+            <h3 data-en="Daily backup">প্রতিদিনের ব্যাকআপ</h3>
             <code>HisabGhor_Backup_2026-12-01_to_2026-12-25_on-2026-12-25_10-30.xlsx</code>
-            <p>সর্বশেষ দুটি কপি থাকে। পুরোনো দৈনিক কপি নিজে থেকেই মুছে যায়।</p>
+            <p data-en="The latest two copies are kept. The oldest daily copy is removed automatically.">সর্বশেষ দুটি কপি থাকে। পুরোনো দৈনিক কপি নিজে থেকেই মুছে যায়।</p>
           </article>
           <article class="dark-card">
-            <h3>মাসের ফাইল</h3>
+            <h3 data-en="Monthly file">মাসের ফাইল</h3>
             <code>HisabGhor_December_2026_2026-12-01_to_2026-12-25_on-2026-12-31.xlsx</code>
-            <p>প্রতি মাসে একটি ফাইল। কখনো বদলানো বা মুছেফেলা হয় না।</p>
+            <p data-en="One file per month. It is never changed or deleted.">প্রতি মাসে একটি ফাইল। কখনো বদলানো বা মুছেফেলা হয় না।</p>
           </article>
           <article class="dark-card">
-            <h3>ফাইলের ভেতরে</h3>
+            <h3 data-en="Inside the file">ফাইলের ভেতরে</h3>
             <ul>
-              <li>দোকানের নাম আর অ্যাকাউন্টের ইমেইল</li>
-              <li>কোন তারিখ থেকে কোন তারিখের হিসাব</li>
-              <li>ব্যাকআপের তারিখ ও সময় (ঢাকা)</li>
-              <li>কতগুলো রেকর্ড আছে—মাল, ক্রেতা, সাপ্লায়ার, বিক্রি, মাল আসা, জমা</li>
+              <li data-en="Shop name and account email">দোকানের নাম আর অ্যাকাউন্টের ইমেইল</li>
+              <li data-en="The date range covered">কোন তারিখ থেকে কোন তারিখের হিসাব</li>
+              <li data-en="Backup date and time (Dhaka)">ব্যাকআপের তারিখ ও সময় (ঢাকা)</li>
+              <li data-en="Record counts—items, customers, suppliers, sales, stock in, payments">কতগুলো রেকর্ড আছে—মাল, ক্রেতা, সাপ্লায়ার, বিক্রি, মাল আসা, জমা</li>
             </ul>
           </article>
           <article class="dark-card">
-            <h3>যেকোনো ব্যাকআপ ফেরত</h3>
-            <p>
+            <h3 data-en="Restore any backup">যেকোনো ব্যাকআপ ফেরত</h3>
+            <p data-en="Sign in on a new phone and the backup list appears—newest first. Pick one by its name, date range and backup date. The app asks once before restoring.">
               নতুন ফোনে সাইন ইন করলেই ব্যাকআপের তালিকা আসে—নতুন আগে। নাম, কোন দিনের হিসাব আর ব্যাকআপের তারিখ দেখে
               বেছে নিন। রিস্টোরের আগে একবার জানতে চাইবে।
             </p>
@@ -240,28 +273,28 @@
       <!-- Download tile -->
       <section class="tile tile-parchment download" id="download">
         <img class="app-icon" src="./assets/icon-512.png" width="120" height="120" alt="হিসাব ঘর অ্যাপের আইকন" />
-        <h2 class="display-lg">আজই শুরু করুন।</h2>
-        <p class="lead">ফোনে নামিয়ে নিন। কয়েক মিনিটেই দোকানের হিসাব শুরু।</p>
+        <h2 class="display-lg" data-en="Start today.">আজই শুরু করুন।</h2>
+        <p class="lead" data-en="Download it to your phone. Start your shop accounts in a few minutes.">ফোনে নামিয়ে নিন। কয়েক মিনিটেই দোকানের হিসাব শুরু।</p>
         <div class="cta-row">
-          <a class="btn primary large" href="./assets/HisabGhor-v1.0.3.apk" download>HisabGhor-v1.0.3.apk নামান</a>
-          <a class="btn ghost" href="https://github.com/rakibulsagor/hisab-ghor" target="_blank" rel="noopener">GitHub-এ দেখুন</a>
+          <a class="btn primary large" href="./assets/HisabGhor-v1.0.3.apk" download data-en="Download HisabGhor-v1.0.3.apk">HisabGhor-v1.0.3.apk নামান</a>
+          <a class="btn ghost" href="https://github.com/rakibulsagor/hisab-ghor" target="_blank" rel="noopener" data-en="View on GitHub">GitHub-এ দেখুন</a>
         </div>
-        <p class="fineprint">সংস্করণ ১.০.৩ · Android ৬.০+ · ৪.৬ MB · অফলাইন · বিনামূল্যে</p>
+        <p class="fineprint" data-en="Version 1.0.3 · Android 6.0+ · 4.6 MB · Offline · Free">সংস্করণ ১.০.৩ · Android ৬.০+ · ৪.৬ MB · অফলাইন · বিনামূল্যে</p>
         <div class="steps">
           <article class="utility-card step">
             <span class="step-num">১</span>
-            <h3>APK নামান</h3>
-            <p>উপরের বোতাম চেপে ফাইলটি ফোনে নামান।</p>
+            <h3 data-en="Download the APK">APK নামান</h3>
+            <p data-en="Tap the button above to download the file to your phone.">উপরের বোতাম চেপে ফাইলটি ফোনে নামান।</p>
           </article>
           <article class="utility-card step">
             <span class="step-num">২</span>
-            <h3>ইনস্টল দিন</h3>
-            <p>ফাইল খুলে Install চাপুন। দরকার হলে “Install unknown apps” অনুমতি দিন।</p>
+            <h3 data-en="Install it">ইনস্টল দিন</h3>
+            <p data-en="Open the file and tap Install. Allow “Install unknown apps” if asked.">ফাইল খুলে Install চাপুন। দরকার হলে “Install unknown apps” অনুমতি দিন।</p>
           </article>
           <article class="utility-card step">
             <span class="step-num">৩</span>
-            <h3>Google দিয়ে সাইন ইন</h3>
-            <p>ফোনের Google অ্যাকাউন্ট বেছে নিন। পুরোনো ব্যাকআপ থাকলে নিজেই ফিরে আসবে।</p>
+            <h3 data-en="Sign in with Google">Google দিয়ে সাইন ইন</h3>
+            <p data-en="Pick the Google account on your phone. If an old backup exists, it comes back automatically.">ফোনের Google অ্যাকাউন্ট বেছে নিন। পুরোনো ব্যাকআপ থাকলে নিজেই ফিরে আসবে।</p>
           </article>
         </div>
       </section>
@@ -274,33 +307,34 @@
               <img src="./assets/logo.svg" alt="" width="32" height="32" />
               <span>হিসাব ঘর</span>
             </a>
-            <p>গ্যাস সিলিন্ডার আর পানির জারের দোকানের সহজ হিসাব। সব হিসাব আপনার ফোনে, ব্যাকআপ আপনার Google Drive-এ।</p>
+            <p data-en="Simple accounting for gas cylinder and water jar shops. All accounts on your phone, backups in your Google Drive.">গ্যাস সিলিন্ডার আর পানির জারের দোকানের সহজ হিসাব। সব হিসাব আপনার ফোনে, ব্যাকআপ আপনার Google Drive-এ।</p>
           </div>
           <div class="footer-col">
-            <h4>অ্যাপ</h4>
-            <a href="#overview">পরিচিতি</a>
-            <a href="#features">ফিচার</a>
-            <a href="#screens">স্ক্রিনশট</a>
-            <a href="#download">ডাউনলোড</a>
+            <h4 data-en="App">অ্যাপ</h4>
+            <a href="#overview" data-en="Overview">পরিচিতি</a>
+            <a href="#features" data-en="Features">ফিচার</a>
+            <a href="#screens" data-en="Screenshots">স্ক্রিনশট</a>
+            <a href="#download" data-en="Download">ডাউনলোড</a>
           </div>
           <div class="footer-col">
-            <h4>ব্যাকআপ</h4>
-            <a href="#backup">ড্রাইভ ব্যাকআপ</a>
-            <a href="#backup">ফাইলের নাম</a>
-            <a href="#backup">রিস্টোর</a>
-            <a href="#backup">Excel রিপোর্ট</a>
+            <h4 data-en="Backup">ব্যাকআপ</h4>
+            <a href="#backup" data-en="Drive backup">ড্রাইভ ব্যাকআপ</a>
+            <a href="#backup" data-en="File names">ফাইলের নাম</a>
+            <a href="#backup" data-en="Restore">রিস্টোর</a>
+            <a href="#backup" data-en="Excel report">Excel রিপোর্ট</a>
           </div>
           <div class="footer-col">
-            <h4>রিসোর্স</h4>
-            <a href="https://github.com/rakibulsagor/hisab-ghor" target="_blank" rel="noopener">GitHub রিপো</a>
-            <a href="./assets/HisabGhor-v1.0.3.apk" download>সর্বশেষ APK</a>
+            <h4 data-en="Resources">রিসোর্স</h4>
+            <a href="https://github.com/rakibulsagor/hisab-ghor" target="_blank" rel="noopener" data-en="GitHub repo">GitHub রিপো</a>
+            <a href="./assets/HisabGhor-v1.0.3.apk" download data-en="Latest APK">সর্বশেষ APK</a>
           </div>
         </div>
         <div class="footer-legal">
-          <span>© ২০২৬ হিসাব ঘর। সর্বস্বত্ব সংরক্ষিত।</span>
-          <span>বাংলাদেশে বানানো · টাকা (৳) · ঢাকা সময়</span>
+          <span data-en="© 2026 Hisab Ghor. All rights reserved.">© ২০২৬ হিসাব ঘর। সর্বস্বত্ব সংরক্ষিত।</span>
+          <span data-en="Made in Bangladesh · Taka (৳) · Dhaka time">বাংলাদেশে বানানো · টাকা (৳) · ঢাকা সময়</span>
         </div>
       </footer>
     </main>
+    <script src="./app.js"></script>
   </body>
 </html>
