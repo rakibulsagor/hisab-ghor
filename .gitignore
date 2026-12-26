@@ -1,0 +1,9 @@
+# APK binaries are published as GitHub Release assets, not committed
+*.apk
+
+# Secrets / local config
+.env
+.env.*
+*.jks
+*.keystore
+keystore.properties
